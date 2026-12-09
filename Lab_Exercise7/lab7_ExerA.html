@@ -1,0 +1,136 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoKampus Volunteer Day</title>
+
+    <!-- External CSS file -->
+    <link rel="stylesheet" href="lab7_ExerA.css">
+    
+</head>
+
+<body>
+
+    <!-- Error identification from original given code:
+         Error 1 (Line 62): Banner position was static.
+         Error 2 (Line 66): Background color was not transparent.
+         Error 3 (Line 93): Wrong slideshow class name "slides".
+         Error 4 (Line 99): Incorrect slideshow array index.
+         Error 5 (Line 100): Incorrect setTimeout function call.
+         Error 6 (Line 105): Wrong button ID "Join" instead of "join".
+         Error 7 (Line 108): Progress width did not include percentage.
+         Error 8 (Line 119): Missing dot in querySelector.
+         Error 9 (Line 122): Assignment operator used instead of comparison.
+    -->
+
+    <!-- Side Navigation -->
+    <nav class="sidebar">
+        <h2>EcoKampus</h2>
+        <a href="#home">Home</a>
+        <a href="#activities">Activities</a>
+        <a href="#progress">Registration</a>
+        <a href="#faq">FAQ</a>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+
+        <!-- Banner Section -->
+        <section class="banner" id="home">
+
+            <img src="banner.jpg"
+                 alt="Students cleaning the beach">
+
+            <h1 class="banner-text">
+                EcoKampus Volunteer Day
+            </h1>
+
+        </section>
+
+        <!-- Slideshow Section -->
+        <section id="activities" class="section">
+
+            <h2>Our Activities</h2>
+
+            <div class="slide">
+                <img src="photo1.jpg" alt="Beach clean-up">
+            </div>
+
+            <div class="slide">
+                <img src="photo2.jpg" alt="Tree planting">
+            </div>
+
+            <div class="slide">
+                <img src="photo3.jpg" alt="Recycling booth">
+            </div>
+
+        </section>
+
+        <!-- Volunteer Progress Section -->
+        <section id="progress" class="section">
+
+            <h2>Volunteer Registration Progress</h2>
+
+            <div class="progress-container">
+                <div class="progress-bar" id="bar"></div>
+            </div>
+
+            <p id="percentage">0%</p>
+
+            <button type="button" id="join">
+                Join as Volunteer
+            </button>
+
+            <button type="button" id="reset">
+                Reset
+            </button>
+
+            <p id="message"></p>
+
+        </section>
+
+        <!-- FAQ Section -->
+        <section id="faq" class="section">
+
+            <h2>Frequently Asked Questions</h2>
+
+            <button type="button" class="collapsible">
+                Who can join?
+            </button>
+
+            <div class="content">
+                <p>All UMT students are welcome.</p>
+            </div>
+
+            <button type="button" class="collapsible">
+                What should I bring?
+            </button>
+
+            <div class="content">
+                <p>Please bring water, gloves and suitable clothing.</p>
+            </div>
+
+            <button type="button" class="collapsible">
+                Where will the event take place?
+            </button>
+
+            <div class="content">
+                <p>The event will take place at the designated beach area.</p>
+            </div>
+
+        </section>
+
+        <!-- Footer -->
+        <footer>
+            <p>Copyright &copy; 2026 EcoKampus Volunteer Day</p>
+        </footer>
+
+    </main>
+
+    <!-- External JavaScript file -->
+    <script src="lab7_ExerA.js"></script>
+
+</body>
+</html>
